@@ -7,7 +7,7 @@ redirect_from:
 ---
 
 {% include base_path %}
-{% assign cv_url = base_path | append: 'files/Qianyue_Wang_CV.pdf' %}
+{% assign cv_url = base_path | append: 'files/my_cv (9).pdf' %}
 
 <!doctype html>
 <html lang="en">
