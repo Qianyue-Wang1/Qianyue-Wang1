@@ -9,19 +9,31 @@ redirect_from:
 ---
 ## 🙋‍♂️ About Me
 
-I am a master's student in Software Engineering at South China University of Technology (SCUT), advised by Prof. [Mingkui Tan](https://tanmingkui.github.io/). I received my B.Eng. in Software Engineering from SCUT in 2024 and expect to graduate in July 2027. My current research focuses on **reliable and efficient LLM reasoning** by invistigating process-level interactive reasoning, where external knowledge and human feedback dynamically engage in the reasoning process to work with LLM-based assitant, instead of being replaced by LLMs. My work has appeared at venues including ICML and NAACL, and Journal of Software.
+Hi! I’m Qianyue.
 
+I am a third-year master’s student in Software Engineering at South China University of Technology (<img src="assets/images/scut.png" alt="" width="20" height="20" style="display:inline; vertical-align:middle;"> SCUT), advised by [Prof. Mingkui Tan](https://tanmingkui.github.io/). I received my B.Eng. in Software Engineering from SCUT in 2024 and expect to graduate in July 2027. My work has appeared at venues including ICML, NAACL, and the Journal of Software.
+
+**As a researcher**, I aim to develop simple and effective methods for addressing real-world challenges. My research focuses on human–LLM collaboration along two complementary topics:
+- **Augmenting Human Cognition with LLMs.** Explore how to structure LLM reasoning and generate meaningful explanations to improve the interpretability and efficiency of complex reasoning.
+- **Human–LLM Collaborative Reasoning.** Explore the efficient interaction mechanisms that enable people to understand, intervene in, and guide LLM reasoning as it unfolds, preserving human autonomy in increasingly capable LLM-based systems.
+
+My long-term goal is to make **LLMs** serve as **trustworthy assistants**, augmenting human capabilities rather than replacing people.
+
+<figure class="research-map">
+  <a href="my_personal_introduction/research_map.png" aria-label="View full-size research journey map">
+    <img src="my_personal_introduction/research_map.png" alt="Research journey map: from trustworthy government question answering and long-form generation to test-time knowledge enhancement, writing-time evidence construction, interactive reasoning, and future human–LLM collaboration." width="1670" height="942" loading="lazy">
+  </a>
+</figure>
+
+**As a programmer**, I use increasingly capable LLMs to **turn ideas that once existed only in my head into working systems**. Feel free to explore the **practical tools** I have open-sourced on my [GitHub](https://github.com/Qianyue-Wang1). Most grew out of specific challenges I encountered in everyday life or research, and so far, I am their primary user. If any of them help you, or if you have suggestions for improvement, please let me know.
+
+**As a living human being**, I enjoy playing simple computer games like Snake and LinkedIn’s Zip, playing tennis, and exploring good food.
+
+<a href="mailto:amandawang12138@gmail.com" style="color: #2f80c9;">Feel free to reach out for a collaboration or just a cup of coffee! ☕</a>
 
 ## 🧠 Research Interests
 
 {% include base_path %}
-<figure class="research-map">
-  <a href="{{ base_path }}/my_personal_introduction/research_map.png" aria-label="View full-size research journey map">
-    <img src="{{ base_path }}/my_personal_introduction/research_map.png" alt="Research journey map: from trustworthy government question answering and long-form generation to test-time knowledge enhancement, writing-time evidence construction, interactive reasoning, and future human–LLM collaboration." width="1670" height="942" loading="lazy">
-  </a>
-</figure>
-
-
 - **Human–LLM Collaborative Reasoning:** Studies how human beings can work together with LLMs with low cognitive burden to solve complex or creative open-ended tasks.
 - **Controllable Content Generation:** Develops methods for coherent long-form writing with reliable insights and standarded format.
 - **Test-time Knowledge Enhancement:** Try to manage knowlege, including retrive, summarize and update knowlege or experience, to improve the interatability and efficiency of complex reasoning tasks.
