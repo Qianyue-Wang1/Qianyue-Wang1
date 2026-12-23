@@ -7,11 +7,10 @@ redirect_from:
   - /about/
   - /about.html
 ---
-## 🙋‍♂️ About Me
+## 🙋‍♂️ Hi! I’m Qianyue.
 
-Hi! I’m Qianyue.
 
-I am a third-year master’s student in Software Engineering at South China University of Technology (<img src="assets/images/scut.png" alt="" width="20" height="20" style="display:inline; vertical-align:middle;"> SCUT), advised by [Prof. Mingkui Tan](https://tanmingkui.github.io/). I received my B.Eng. in Software Engineering from SCUT in 2024 and expect to graduate in July 2027. My work has appeared at venues including ICML, NAACL, and the Journal of Software.
+I am a 3-year master’s student in <img src="assets/images/scut.png" alt="" width="20" height="20" style="display:inline; vertical-align:middle;"> Software Engineering at South China University of Technology (SCUT), advised by [Prof. Mingkui Tan](https://tanmingkui.github.io/). I received my B.Eng. in Software Engineering from SCUT in 2024. 
 
 **As a researcher**, I aim to develop simple and effective methods for addressing real-world challenges. My research focuses on human–LLM collaboration along two complementary topics:
 - **Augmenting Human Cognition with LLMs.** Explore how to structure LLM reasoning and generate meaningful explanations to improve the interpretability and efficiency of complex reasoning.
@@ -31,21 +30,14 @@ My long-term goal is to make **LLMs** serve as **trustworthy assistants**, augme
 
 <a href="mailto:amandawang12138@gmail.com" style="color: #2f80c9;">Feel free to reach out for a collaboration or just a cup of coffee! ☕</a>
 
-## 🧠 Research Interests
-
-{% include base_path %}
-- **Human–LLM Collaborative Reasoning:** Studies how human beings can work together with LLMs with low cognitive burden to solve complex or creative open-ended tasks.
-- **Controllable Content Generation:** Develops methods for coherent long-form writing with reliable insights and standarded format.
-- **Test-time Knowledge Enhancement:** Try to manage knowlege, including retrive, summarize and update knowlege or experience, to improve the interatability and efficiency of complex reasoning tasks.
-
 
 ## 🔥 Recent News
 
 <div style="max-height: 300px; overflow-y: auto; padding: 0;">
   <ul style="list-style-type: none; margin: 0; padding: 0;">
-    <li>2026: Our Work on test-time intervention for efficient deep reasoning is accepted by <strong>ICML 2026</strong>.</li>
-    <li>2026: Our work on trustworthy government question answering is published in the <strong>Journal of Software</strong>.</li>
-    <li>2025: Our work on long-form story generation appears at <strong>NAACL 2025</strong>.</li>
+    <li>2026: One paper on test-time intervention for efficient deep reasoning is accepted by <strong>ICML 2026</strong>.</li>
+    <li>2026: One paper on trustworthy government question answering is published in the <strong>Journal of Software</strong>.</li>
+    <li>2025: One paper on long-form story generation appears at <strong>NAACL 2025</strong>.</li>
   </ul>
 </div>
 
@@ -146,13 +138,30 @@ Check the full list on [Google Scholar](https://scholar.google.com/citations?hl=
 - Guangdong Provincial College Student Innovation Project, Project Participant, 2022-2023.
 
 ## 💻 Internships
-- 2026.07-2026.08, China Southern Power Grid Technology Co., Ltd, **Algorithm Intern**.
-Research on the efficient adjustment of large-scale power grid parameters, and the accumulation and application of adjustment experience.
-- 2025.06–present, Pazhou Laboratory, **Algorithm Intern**. Contributed to team research and developed MindTock, an in-house LLM experience platform.
+
+<img src="assets/images/china-southern-power-grid.png" alt="" style="display:block; width:150px; max-width:100%; height:auto; margin-bottom:0.5em;">
+
+**Research Intern**, China Southern Power Grid Technology Co., Ltd.  
+Guangzhou, China · Jul 2026–Aug 2026
+- Designed and implemented LLM-based agents for automated large-scale power grid adjustment.
+- Explored the reuse of prior experience and developed regional power balance recommendation algorithms to reduce reliance on empirical judgment in power system planning.
+
+<img src="assets/images/pazhou-lab.png" alt="" width="40" height="40" style="display:block; margin-top:1.2em; margin-bottom:0.5em;">
+
+**Research Intern**, Pazhou Laboratory  
+Guangzhou, China · Jun 2025–Present
+- Conduct research on human–LLM collaboration methods.
+- Built an in-house website to demonstrate a novel interaction paradigm and led related qualitative and quantitative experiments.
 
 ## 🤝 Industry Collaboration
 
-- 2025.10–2028.10, core member of an industry collaboration with China Southern Power Grid on AI-based main grid planning and decision support. Designed a data-driven analytical report writing system and traceable links between planning results, conclusions, and report content, with support for targeted revisions.
+<img src="assets/images/china-southern-power-grid.png" alt="" style="display:block; width:150px; max-width:100%; height:auto; margin-bottom:0.5em;">
+
+**Core Member**, Industry Collaboration with China Southern Power Grid  
+Oct 2025–Oct 2028
+
+- Contribute to an industry collaboration on AI-based main grid planning and decision support.
+- Designed a data-driven analytical report writing system that links planning results, conclusions, and report content to support traceability and targeted revisions.
 
 ## 🎓 Professional Activities
 - ICLR 2027, Reviewer.
