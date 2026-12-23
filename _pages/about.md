@@ -13,10 +13,10 @@ redirect_from:
 I am a 3-year master’s student in <img src="assets/images/scut.png" alt="" width="20" height="20" style="display:inline; vertical-align:middle;"> Software Engineering at South China University of Technology (SCUT), advised by [Prof. Mingkui Tan](https://tanmingkui.github.io/). I received my B.Eng. in Software Engineering from SCUT in 2024. 
 
 **As a researcher**, I aim to develop simple and effective methods for addressing real-world challenges. My research focuses on human–LLM collaboration along two complementary topics:
-- **Augmenting Human Cognition with LLMs.** Explore how to structure LLM reasoning and generate meaningful explanations to improve the interpretability and efficiency of complex reasoning.
-- **Human–LLM Collaborative Reasoning.** Explore the efficient interaction mechanisms that enable people to understand, intervene in, and guide LLM reasoning as it unfolds, preserving human autonomy in increasingly capable LLM-based systems.
+- **Augmenting Human Cognition with LLMs.** Explore how to control LLM to generate the structural content with meaningful explanations to improve the interpretability and efficiency of complex reasoning.
+- **Human–LLM Collaborative Reasoning.** Explore the efficient interaction mechanisms that enable human to understand, intervene in, and guide LLM reasoning as it unfolds, preserving human autonomy in increasingly capable LLM-based systems.
 
-My long-term goal is to make **LLMs** serve as **trustworthy assistants**, augmenting human capabilities rather than replacing people.
+My long-term goal is to make **LLMs** serve as **trustworthy assistants**, augmenting human capabilities rather than replacing human.
 
 <figure class="research-map">
   <a href="my_personal_introduction/research_map.png" aria-label="View full-size research journey map">
@@ -52,7 +52,7 @@ Check the full list on [Google Scholar](https://scholar.google.com/citations?hl=
 <div id="research-publications">
   <div class="publication-filters" role="group" aria-label="Filter publications by research direction" hidden>
     <button type="button" data-publication-filter="all" aria-pressed="true" aria-controls="publication-results">All</button>
-    <button type="button" data-publication-filter="collaboration" aria-pressed="false" aria-controls="publication-results">Human–LLM Collaborative Reasoning and Interaction</button>
+    <button type="button" data-publication-filter="collaboration" aria-pressed="false" aria-controls="publication-results">Human–LLM Collaborative Reasoning</button>
     <button type="button" data-publication-filter="generation" aria-pressed="false" aria-controls="publication-results">Controllable Content Generation</button>
     <button type="button" data-publication-filter="knowledge" aria-pressed="false" aria-controls="publication-results">Test-time Knowledge Enhancement</button>
   </div>
