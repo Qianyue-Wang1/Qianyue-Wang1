@@ -13,7 +13,8 @@ redirect_from:
 I am a 3-year master’s student in <img src="assets/images/scut.png" alt="" width="20" height="20" style="display:inline; vertical-align:middle;"> Software Engineering at South China University of Technology (SCUT), advised by [Prof. Mingkui Tan](https://tanmingkui.github.io/). I received my B.Eng. in Software Engineering from SCUT in 2024. 
 
 **As a researcher**, I aim to develop simple and effective methods for addressing real-world challenges. My research focuses on human–LLM collaboration along two complementary topics:
-- **Augmenting Human Cognition with LLMs.** Explore how to control LLM to generate the structural content with meaningful explanations to improve the interpretability and efficiency of complex reasoning.
+- **Augmenting Human Cognition with LLMs.** Explore how to make LLMs organize and communicate information in ways that support human understanding and reasoning. 
+
 - **Human–LLM Collaborative Reasoning.** Explore the efficient interaction mechanisms that enable human to understand, intervene in, and guide LLM reasoning as it unfolds, preserving human autonomy in increasingly capable LLM-based systems.
 
 My long-term goal is to make **LLMs** serve as **trustworthy assistants**, augmenting human capabilities rather than replacing human.
