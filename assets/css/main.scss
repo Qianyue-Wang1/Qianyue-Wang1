@@ -39,3 +39,39 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+/* Give the homepage profile and main content more room on desktop screens. */
+@include breakpoint($large) {
+  #main.homepage-layout {
+    max-width: 1480px;
+
+    > .sidebar {
+      width: 220px;
+      margin-right: 30px;
+    }
+
+    > .page {
+      width: calc(100% - 250px);
+      margin: 0;
+      padding: 0;
+    }
+
+    .author__urls li {
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+  }
+}
+
+@include breakpoint($x-large) {
+  #main.homepage-layout {
+    > .sidebar {
+      width: 250px;
+      margin-right: 36px;
+    }
+
+    > .page {
+      width: calc(100% - 286px);
+    }
+  }
+}
